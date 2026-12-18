@@ -210,7 +210,7 @@ var require_autocut = __commonJS({
     var PROVIDERS = {
       anthropic: { kind: "anthropic", url: "https://api.anthropic.com/v1/messages", model: "claude-haiku-5-5", env: "ANTHROPIC_API_KEY" },
       openai: { kind: "openai", url: "https://api.openai.com/v1/chat/completions", model: "gpt-4o-mini", env: "OPENAI_API_KEY", newTokens: true },
-      gemini: { kind: "gemini", url: "https://generativelanguage.googleapis.com/v1beta/models/", model: "gemini-2.5-flash", env: "GEMINI_API_KEY" },
+      gemini: { kind: "gemini", url: "https://generativelanguage.googleapis.com/v1beta/models/", model: "gemini-3.5-flash-lite", env: "GEMINI_API_KEY" },
       xai: { kind: "openai", url: "https://api.x.ai/v1/chat/completions", model: "grok-3-mini", env: "XAI_API_KEY" },
       deepseek: { kind: "openai", url: "https://api.deepseek.com/chat/completions", model: "deepseek-chat", env: "DEEPSEEK_API_KEY" },
       groq: { kind: "openai", url: "https://api.groq.com/openai/v1/chat/completions", model: "llama-3.3-70b-versatile", env: "GROQ_API_KEY" },
